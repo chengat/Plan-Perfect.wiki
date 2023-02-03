@@ -1,5 +1,3 @@
-### Planned Roadmap for our project (subjected to change)
-
 ## Iteration 1
 
 1. View Calendar: As a student, I want to be able to view my calendar in an easy to read, formatted way so that I can see my events for the 
@@ -65,3 +63,7 @@
    duration, how to improve sleep, develop healthy eating habits, etc. Priority: Medium. Cost: 2 days
    * Navigation Assistance: User can copy/paste link from Google Maps and incorporate it within their event to help get directions to the 
    event location when needed. Priority: Low. Cost: 4 days
+
+***
+Note: The above mentioned costs are subjected to changes depending on availability of resources and troubleshooting.
+
