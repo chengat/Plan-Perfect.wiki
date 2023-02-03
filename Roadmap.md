@@ -1,6 +1,6 @@
-**### Planned Roadmap for our project**
+### Planned Roadmap for our project (subjected to change)
 
-**## Iteration 1**
+## Iteration 1
 
 1. View Calendar: As a student, I want to be able to view my calendar in an easy to read, formatted way so that I can see my events for the 
    day in a clear and concise manner. 
@@ -24,7 +24,7 @@
    * Different Font Sizes: Edit the fonts and font sizes of the calendar and event names. Priority: Medium. Cost: 1 day
    * Increase/Decrease Size of Calendar: Increase/Decrease the size of the calendar for user-preferred readability Priority: Low. Cost: 2 days
 
-**## Iteration 2**
+## Iteration 2
 
 1. Categorize Events: As a schedule user, I want to be able to categorize events so that I can understand my priorities and get work done 
    quicker. Priority: Medium. Cost: 5 days
@@ -44,7 +44,7 @@
    manner. Priority: High. Cost: 3 days
    * Import/Export Calendar Templates: Import/export different calendar templates. Priority: Medium. Cost: 2 days
 
-**## Iteration 3**
+## Iteration 3
 
 1. Reminders: As an event organizer, I want to set goals and examine available time slots in my schedule so that I can better plan events. Priority: High. Cost: 7 days
    * Goals: Set goals over a short/long period to be achieved once events in the schedule are followed. Remind user of goal progress. 
