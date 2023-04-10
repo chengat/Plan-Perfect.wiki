@@ -1,26 +1,26 @@
-## Iteration 1
+**## Iteration 1**
 
-1. View Calendar: As a student, I want to be able to view my calendar in an easy to read, formatted way so that I can see my events for the 
-   day in a clear and concise manner. 
-   Priority: High. Cost: 10 days
-   View Events: Display events that user has added. Priority: High. Cost: 5 days
-   Daily, Weekly, Monthly and Yearly View: Display the calendar in a daily, weekly and monthly yearly view, with the ability to change 
-   seamlessly between views. Priority: Medium. Cost: 3 days
-   Event Timing: Choose the start and end time of events. When choosing event timings, allow increment by 5 minutes. Priority: High. Cost: 1 
-   day
-   Time Formatting: Option to utilize 12 hour or 24 hour time display. Priority: Low. Cost: 1 day
+**1. View Calendar: As a student, I want to be able to view my calendar in an easy to read, formatted way so that I can see my events for the **
+   **day in a clear and concise manner. **
+   **Priority: High. Cost: 10 days**
+   *** View Events: Display events that user has added. Priority: High. Cost: 5 days**
+   *** Daily, Weekly, Monthly and Yearly View: Display the calendar in a daily, weekly and monthly yearly view, with the ability to change **
+     **seamlessly between views. Priority: Medium. Cost: 3 days**
+   *** Event Timing: Choose the start and end time of events. When choosing event timings, allow increment by 5 minutes. Priority: High. Cost: 1 **
+     **day**
+   *** Time Formatting: Option to utilize 12 hour or 24 hour time display. Priority: Low. Cost: 1 day**
 
-********************2. Add/Delete Events & Calendars: As a parent, I want to be able to create and delete events with ease so that I have the flexibility to ********************
-   ********************change my schedule based on upcoming events. 
-   Priority: High. Cost: 5 days
-   Create Multiple Calendars: Create and categorize additional calendars Priority: Medium. Cost: 3 days
-    Repeat Events: Option to events to be repeated on specific days, weeks, months or years Priority: Medium. Cost: 2 days
+**2. Add/Delete Events & Calendars: As a parent, I want to be able to create and delete events with ease so that I have the flexibility to **
+   **change my schedule based on upcoming events. **
+   **Priority: High. Cost: 5 days**
+   *** Create Multiple Calendars: Create and categorize additional calendars Priority: Medium. Cost: 3 days**
+   *** Repeat Events: Option to events to be repeated on specific days, weeks, months or years Priority: Medium. Cost: 2 days**
 
-3. Editing the Calendar: As a teacher, I want to be able to edit the font, size and templates of a calendar so I can organize my reminders 
-   as I want. Priority: High. Cost: 5 days
-   Different Templates: Add different templates for current and potential future use. Priority: Medium. Cost: 2 days
-   Different Font Sizes: Edit the fonts and font sizes of the calendar and event names. Priority: Medium. Cost: 1 day
-   Increase/Decrease Size of Calendar: Increase/Decrease the size of the calendar for user-preferred readability Priority: Low. Cost: 2 days
+**3. Editing the Calendar: As a teacher, I want to be able to edit the font, size and templates of a calendar so I can organize my reminders **
+   **as I want. Priority: High. Cost: 5 days**
+   *** Different Templates: Add different templates for current and potential future use. Priority: Medium. Cost: 2 days**
+   *** Different Font Sizes: Edit the fonts and font sizes of the calendar and event names. Priority: Medium. Cost: 1 day**
+   *** Increase/Decrease Size of Calendar: Increase/Decrease the size of the calendar for user-preferred readability Priority: Low. Cost: 2 days**
 
 ## Iteration 2
 
