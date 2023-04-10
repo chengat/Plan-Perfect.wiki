@@ -63,7 +63,3 @@
    * Dark Mode: User can choose between dark mode and light mode based on their preferences. Calendar will have dark mode by default. 
    Priority: Medium. Cost: 2 days
    
-
-***
-Note: The above mentioned costs are subjected to changes depending on availability of resources and troubleshooting.
-
