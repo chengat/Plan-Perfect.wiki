@@ -53,11 +53,16 @@
    easier planning. Priority: Medium. Cost: 4 days
 
 3. Tips: As a traveler, I want my calendar to help me in making better decisions and helping me for navigation purposes. Priority: Medium. 
-   Cost: 6 days
-   * Suggestions: Based on basic activities such as sleeping, showering, eating food, provide suggestions such as recommended sleep and shower 
-   duration, how to improve sleep, develop healthy eating habits, etc. Priority: Medium. Cost: 2 days
+   Cost: 1 day
    * Navigation Assistance: User can copy/paste link from Google Maps and incorporate it within their event to help get directions to the 
-   event location when needed. Priority: Low. Cost: 4 days
+   event location when needed. Priority: Low. Cost: 1 day
+
+4. Theme: As a person with eye problems, I want my calendar to have darker tones so that I can view my schedule without putting much strain on 
+   my eye. Priority: Medium. 
+   Cost: 2 days
+   * Dark Mode: User can choose between dark mode and light mode based on their preferences. Calendar will have dark mode by default. 
+   Priority: Medium. Cost: 2 days
+   
 
 ***
 Note: The above mentioned costs are subjected to changes depending on availability of resources and troubleshooting.
